@@ -3,15 +3,15 @@
 namespace Webbingbrasil\FilamentAdvancedFilter\Filters;
 
 use Carbon\Carbon;
-use Filament\Forms\Get;
+use Filament\Tables\Filters\Filter;
 use Filament\Forms\Components\Select;
-use Filament\Tables\Filters\BaseFilter;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\DatePicker;
 use Illuminate\Database\Eloquent\Builder;
+use Filament\Schemas\Components\Utilities\Get;
 use Webbingbrasil\FilamentAdvancedFilter\Concerns\HasClauses;
 
-class DateFilter extends BaseFilter
+class DateFilter extends Filter
 {
     use HasClauses;
 

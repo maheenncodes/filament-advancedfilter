@@ -2,13 +2,13 @@
 
 namespace Webbingbrasil\FilamentAdvancedFilter\Filters;
 
-use Filament\Forms\Get;
-use Filament\Tables\Filters\BaseFilter;
+use Filament\Tables\Filters\Filter;
 use Filament\Forms\Components\TextInput;
 use Illuminate\Database\Eloquent\Builder;
+use Filament\Schemas\Components\Utilities\Get;
 use Webbingbrasil\FilamentAdvancedFilter\Concerns\HasClauses;
 
-class NumberFilter extends BaseFilter
+class NumberFilter extends Filter
 {
     use HasClauses;
 

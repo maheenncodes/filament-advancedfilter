@@ -2,12 +2,12 @@
 
 namespace Webbingbrasil\FilamentAdvancedFilter\Concerns;
 
-use Filament\Forms\Components\Component;
-use Filament\Forms\Components\Fieldset;
-use Filament\Forms\Components\Select;
-use Filament\Tables\Filters\Concerns\HasRelationship;
 use Closure;
+use Filament\Forms\Components\Select;
+use Filament\Schemas\Components\Fieldset;
 use Illuminate\Database\Eloquent\Builder;
+use Filament\Schemas\Components\Component;
+use Filament\Tables\Filters\Concerns\HasRelationship;
 
 trait HasClauses
 {
@@ -93,7 +93,7 @@ trait HasClauses
             $clause->default($defaultState);
         }
 
-        return $this->evaluate($this->formSchema, [
+        return $this->evaluate($this->schema, [
             'clauseField' => $clause,
             'fields' => $fields
         ]) ?? [

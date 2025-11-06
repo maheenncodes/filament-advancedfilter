@@ -2,11 +2,11 @@
 
 namespace Webbingbrasil\FilamentAdvancedFilter\Filters;
 
-use Filament\Tables\Filters\BaseFilter;
+use Filament\Tables\Filters\Filter;
 use Illuminate\Database\Eloquent\Builder;
 use Webbingbrasil\FilamentAdvancedFilter\Concerns\HasClauses;
 
-class BooleanFilter extends BaseFilter
+class BooleanFilter extends Filter
 {
     use HasClauses;
 
